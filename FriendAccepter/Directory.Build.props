@@ -5,7 +5,7 @@
 	<PropertyGroup>
 		<Description>Simple ASF plugin for accepting all friend invites.</Description>
 		<PluginName>FriendAccepter</PluginName>
-		<Version>3.0.0.0</Version>
+		<Version>3.1.0.0</Version>
 	</PropertyGroup>
 
 	<!-- ASF V6 targets net10.0; V7 targets net11.0. Match plugin API surface to the referenced ASF. -->
