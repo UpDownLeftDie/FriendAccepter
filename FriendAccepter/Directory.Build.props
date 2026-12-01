@@ -4,7 +4,19 @@
 
 	<PropertyGroup>
 		<Description>Simple ASF plugin for accepting all friend invites.</Description>
-		<Version>2.1.0.0</Version>
+		<PluginName>FriendAccepter</PluginName>
+		<Version>3.0.0.0</Version>
+	</PropertyGroup>
+
+	<!-- ASF V6 targets net10.0; V7 targets net11.0. Match plugin API surface to the referenced ASF. -->
+	<PropertyGroup Condition="'$(TargetFramework)' == 'net10.0'">
+		<DefineConstants>$(DefineConstants);ASF_V6</DefineConstants>
+		<AsfMajor>6</AsfMajor>
+	</PropertyGroup>
+
+	<PropertyGroup Condition="'$(TargetFramework)' == 'net11.0'">
+		<DefineConstants>$(DefineConstants);ASF_V7</DefineConstants>
+		<AsfMajor>7</AsfMajor>
 	</PropertyGroup>
 
 	<Import Project="$([MSBuild]::GetPathOfFileAbove('Directory.Build.props', '$(MSBuildThisFileDirectory)../'))"/>

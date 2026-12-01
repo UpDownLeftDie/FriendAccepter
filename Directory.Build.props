@@ -1,9 +1,9 @@
 <Project>
 	<PropertyGroup>
 		<ApplicationIcon/>
-		<Authors>ezhevita</Authors>
+		<Authors>UpDownLeftDie</Authors>
 		<Company>$(Authors)</Company>
-		<Copyright>Copyright © $(Company) 2020-$([System.DateTime]::UtcNow.Year)</Copyright>
+		<Copyright>Copyright © ezhevita, $(Company) 2020-$([System.DateTime]::UtcNow.Year)</Copyright>
 		<PackageIcon/>
 		<PackageProjectUrl>https://github.com/$(Company)/$(MSBuildProjectName)</PackageProjectUrl>
 		<PackageReleaseNotes>$(PackageProjectUrl)/releases</PackageReleaseNotes>
