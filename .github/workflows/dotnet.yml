@@ -21,7 +21,7 @@ jobs:
             asf_ref: 6.3.11.7
             dotnet_sdk: "10.0.x"
           - asf_major: 7
-            asf_ref: ""
+            asf_ref: 7.0.0.11
             dotnet_sdk: "11.0.x"
 
     runs-on: ubuntu-latest
